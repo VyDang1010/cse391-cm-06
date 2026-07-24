@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampusMart — Responsive (Buoi 5)</title>
+    <title>CampusMart — JS (Buoi 6)</title>
     <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
@@ -25,6 +25,10 @@
         <h2>Do choi cong nghe cho sinh vien</h2>
         <a href="#products" class="cm-btn">Xem catalog</a>
      </section>
+
+     <!-- Stats section -->
+      <section id="stats" data-testid="cm-stats" aria-live="polite">
+      </section>
 
     <!-- Main CampusMart - Catalog  -->
     <main class="cm-main" id="home">
@@ -292,8 +296,8 @@
                     </tbody>
                 </table>
             </div>
-            <p>So san pham = 8</p>
-            <p data-testid="cm-inventory-total">Tong gia tri kho = 41380000</p>
+            <!-- <p>So san pham = 8</p>
+            <p data-testid="cm-inventory-total">Tong gia tri kho = 41380000</p> -->
         </section>
 
         <!-- Section about -->
@@ -353,9 +357,11 @@
 
     <!-- Footer CampusMart - Catalog -->
     <footer>
-        <p>CSE391 - CampusMart UI - Buoi 5</p>
+        <p>CSE391 - CampusMart UI - Buoi 6</p>
     </footer>
 
-    <!-- CM_EXPECT product_count=8 card_count=8 inventory_value=41380000 responsive=640,1024 -->
+    <!-- CM_EXPECT product_count=8 inventory_value=41380000 js_files=data.js,app.js -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
